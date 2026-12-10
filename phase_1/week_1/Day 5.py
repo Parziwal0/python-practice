@@ -1,44 +1,56 @@
-# Convert the string '42' to an int
+# Print your name, course, and year on three lines using one print with \n
 
-x=int('42')   
-print(x, type(x))
+print("badri\nPython\n2026")
 
-# Convert '3.14' to a float 
+#  Print '1 | 2 | 3' using sep 
 
-u= float ("3.14")
-print(u, type(u))
+print(1, 2, 3, sep=" | ")
 
-# Convert the number 100 to a string 
+#Build 'Asha is 25' three ways: f-string, comma, and + 
 
-c =str("100")
-print(c , type (c))
+print("Asha", "is", "25")
+print("Asha" + "is" + "25")
+print(f"Asha is 25")
 
-# Convert 7 to a float 
+# Swap two variables and print before/after 
 
-s = float(7)
-print(s)
+x =2
+y=4
+print("before swap = ",x ,y)
+x, y = y, x
+print("after swap = ",x ,y,)
 
-# Convert 'abc' to a list of characters
+#  Assign 0 to three counters in one line
 
-q = list("abc")
-print(type(q))
+a = b = c = 0
+print( a , b , c )
 
-# Fix '5' + 3 to produce the number 8 
-# Fix '5' + 3 to produce the string '53'
+# Convert '2026' to int, add 1, print as a string message
 
-print(int('5') + 3)
-print('5' +  str(3))
+year = int('2026')
+year += 1
+print(f"The next year is {year}")
 
-# Read a name with input() and greet the user 
+# Print pi to 3 decimal places
 
-name = str(input("Enter your name :- ")) 
-print("hello", name)
+pi = 3.1415
+print(f"Pi is {pi:.3f}")    
 
-# Read an age with input(), add 1, and print
+# Read a number with input(), double it, and print
 
-age =int(input("Enter your age :- "))
-print("Next year your age will be", age + 1)
+num = int(input("Enter a number: "))*2
+print("Double of your number is", num )
 
-# Build an age-in-months calculator reading input 
+# Print a receipt line: item, qty, price with aligned tabs 
 
-print("Enter your age in months will be :- " , age *12)
+item = "Apple"
+qty = 5
+price = 1.29
+print("Item \t Qty \t Price")
+
+# Write a mini profile: name, age, city, student(bool) via f-string 
+name = "Badri"
+age = 13
+city = "goa"
+student = True
+print(f"Name: {name} \n Age: {age} \n City: {city} \n Student: {student} ")

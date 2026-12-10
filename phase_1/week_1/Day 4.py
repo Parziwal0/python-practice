@@ -1,72 +1,44 @@
-#Create an int, a float, and a complex number; print each type
+# Convert the string '42' to an int
 
-x = 13
-y = 67.9
-z = 3 + 5j
-print(type(x), type(y), type(z))
+x=int('42')   
+print(x, type(x))
 
-# Show that Python ints have no overflow (2**100)
+# Convert '3.14' to a float 
 
-print(2**100)
+u= float ("3.14")
+print(u, type(u))
 
-# Use underscores as digit separators in a large int
+# Convert the number 100 to a string 
 
-x = 100_00_0
-print(x)
+c =str("100")
+print(c , type (c))
 
-# Get the real and imaginary parts of 2+3j 
+# Convert 7 to a float 
 
-z = 2 + 3j
-print(z.real) 
-print(z.imag) 
-print(type(z)) 
+s = float(7)
+print(s)
 
-# Write a string with an apostrophe two different ways 
+# Convert 'abc' to a list of characters
 
-massage = "I'm learning Python"
-massage = 'I\'m learning Python'
+q = list("abc")
+print(type(q))
 
-# Write a 3-line string using triple quotes
+# Fix '5' + 3 to produce the number 8 
+# Fix '5' + 3 to produce the string '53'
 
-massage = """I'm learning Python.
-i love it """
+print(int('5') + 3)
+print('5' +  str(3))
 
-# Slice the first three characters of 'Python' 
+# Read a name with input() and greet the user 
 
-y = "Python"
-print(y[0:3])
+name = str(input("Enter your name :- ")) 
+print("hello", name)
 
-# Get the length of a string
+# Read an age with input(), add 1, and print
 
-print(len(y))
+age =int(input("Enter your age :- "))
+print("Next year your age will be", age + 1)
 
-# Concatenate and repeat strings 
+# Build an age-in-months calculator reading input 
 
-print(y + " is fun!")
-
-# Uppercase, lowercase, and strip a string
-
-print(y.upper())
-print(y.lower())
-
-#  Split 'a,b,c' on commas
-
-print("a,b,c" . split(","))
-
-# Create a None variable and test it with is None 
-
-z = None
-print(type(z))
-
-# Count Trues in a list using sum()
-
-_list = [True, False, True, True]
-print(sum(_list))
-
-#Get the length of a string 
-
-print(len(y))
-
-# Slice the first three characters of 'Python' 
-
-print(y[0:3])
+print("Enter your age in months will be :- " , age *12)

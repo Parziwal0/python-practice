@@ -1,79 +1,83 @@
-# Print your name, age, and city on three separate lines
+# Start at 0 and use += to reach 10 in two steps
 
-print("name","age","city",sep="-")
+x = 0
+x += 17
+x -= 7
+print(x) 
 
-# Print three values separated by hyphens using sep
+# Use -= to subtract from a score 
 
-print("1","2","4",sep="-")
+score = 100
+score -= 60
+print(score)
 
-# Print 'Loading...' then 'done' on the same line using end
+# Double a value with *= 
 
-print("loding...",end="")
-print("done")
+x = 1
+x *= 67
+print(x)
 
-# Print a date as 2026/27/28 using sep
+# Build a string 'Python' using += from 'Py' 
 
-print("2026","27","28",sep="/" )
+x = "py"
+x += "thon"
+print(x)
 
-# Print a date as 2024/01/15 using sep
+#  Create variables for your name, age, height, and
 
-print("nizampet\nminnahar")
+x = "badri"
+age = 20
+height = 5.9
+is_student = True
+print(type(x), type(age), type(height), type(is_student))
 
-# Use \t to print a name and score in aligned columns 
+# Assign 1, 2, 3 to x, y, z in one line
 
-print("badri\t67 \\ 100")
+x , y , z = 1, 2, 35
+print(x, y, z)
 
-# Print a Windows file path with literal backslashes
+# Assign the value 0 to three variables in one line
 
-print("C:\\Users\\Badri\\Documents\\Python")
+a = b = c = 8
+print(a, b, c)
 
-# Print a sentence containing double quotes 
+# Swap two variables without a temp variable 
 
-print('i said to him \"hello\"')  # OR print("i said to him "hello"")
+_x = 6
+_y = 7
+_x, _y = _y, _x
+print(_x, _y)   
 
-# Build a sentence from name and age using an f-string
+# Unpack a 2-element list into two variables 
 
-name="Badri"
-age=13
-print(f"{name} is {age} years old.")
+a, b = [1, 2]
 
-# Build the same sentence using comma-separated print
+# Unpack a 3-item list of fruits into three names
 
-print("My","name","is",name,sep=",") 
+fruits = ["chestnut", "banana", "mango"]
 
-#  Build the same sentence using + and str()
+# Assign name and age together from two values 
 
-print("My","age","is",str(age),sep=",")
+name, age = "baderi", 25
 
-# Print pi rounded to 2 decimal places with an f-string
+# Print 'Age: 25' by concatenating with str()
 
-pi=3.14
-print(f"{pi:.2f}")
+print("Age: " + str(age))
 
-# Print 1250000 with thousands separators
+# Swap three variables without a temp variable 
 
-price =1250000
-print(f"{price:,}")
+a =1 
+b = 2
+c = 3
+a, b, c = c, a, b
+print ("a =",a,"b =", b,"c =" ,c)
 
-# Print 0.256 as a percentage with one decimal
+# Assign multiple values then swap two of them
 
-x=0.256
-print(f"{x:.1%}")
-
-# Print a 3x3 box of stars using \n in one string
-
-print("***\n***\n***")  
-""" Or use print("***" * 3) to print *** three times in a row. """
-
-# Print an empty line between two messages
-
-print("Hello\n\nWorld")
-
-"""Predict output: print('a','b',sep='',end='!') then print('c')
-ans ab!c"""
-
-# Print a function's docstring via __doc__ 
-def greet():
-    """This function greets the user."""
-    print("Hello!")
-print(greet.__doc__)
+x = 4
+y = 5
+z = 6
+x  = x *z
+y  = y *z
+x,y =y,x
+print(x, y,)

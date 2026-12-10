@@ -1,83 +1,72 @@
-# Start at 0 and use += to reach 10 in two steps
+#Create an int, a float, and a complex number; print each type
 
-x = 0
-x += 17
-x -= 7
-print(x) 
+x = 13
+y = 67.9
+z = 3 + 5j
+print(type(x), type(y), type(z))
 
-# Use -= to subtract from a score 
+# Show that Python ints have no overflow (2**100)
 
-score = 100
-score -= 60
-print(score)
+print(2**100)
 
-# Double a value with *= 
+# Use underscores as digit separators in a large int
 
-x = 1
-x *= 67
+x = 100_00_0
 print(x)
 
-# Build a string 'Python' using += from 'Py' 
+# Get the real and imaginary parts of 2+3j 
 
-x = "py"
-x += "thon"
-print(x)
+z = 2 + 3j
+print(z.real) 
+print(z.imag) 
+print(type(z)) 
 
-#  Create variables for your name, age, height, and
+# Write a string with an apostrophe two different ways 
 
-x = "badri"
-age = 20
-height = 5.9
-is_student = True
-print(type(x), type(age), type(height), type(is_student))
+massage = "I'm learning Python"
+massage = 'I\'m learning Python'
 
-# Assign 1, 2, 3 to x, y, z in one line
+# Write a 3-line string using triple quotes
 
-x , y , z = 1, 2, 35
-print(x, y, z)
+massage = """I'm learning Python.
+i love it """
 
-# Assign the value 0 to three variables in one line
+# Slice the first three characters of 'Python' 
 
-a = b = c = 8
-print(a, b, c)
+y = "Python"
+print(y[0:3])
 
-# Swap two variables without a temp variable 
+# Get the length of a string
 
-_x = 6
-_y = 7
-_x, _y = _y, _x
-print(_x, _y)   
+print(len(y))
 
-# Unpack a 2-element list into two variables 
+# Concatenate and repeat strings 
 
-a, b = [1, 2]
+print(y + " is fun!")
 
-# Unpack a 3-item list of fruits into three names
+# Uppercase, lowercase, and strip a string
 
-fruits = ["chestnut", "banana", "mango"]
+print(y.upper())
+print(y.lower())
 
-# Assign name and age together from two values 
+#  Split 'a,b,c' on commas
 
-name, age = "baderi", 25
+print("a,b,c" . split(","))
 
-# Print 'Age: 25' by concatenating with str()
+# Create a None variable and test it with is None 
 
-print("Age: " + str(age))
+z = None
+print(type(z))
 
-# Swap three variables without a temp variable 
+# Count Trues in a list using sum()
 
-a =1 
-b = 2
-c = 3
-a, b, c = c, a, b
-print ("a =",a,"b =", b,"c =" ,c)
+_list = [True, False, True, True]
+print(sum(_list))
 
-# Assign multiple values then swap two of them
+#Get the length of a string 
 
-x = 4
-y = 5
-z = 6
-x  = x *z
-y  = y *z
-x,y =y,x
-print(x, y,)
+print(len(y))
+
+# Slice the first three characters of 'Python' 
+
+print(y[0:3])
