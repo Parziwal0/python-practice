@@ -26,3 +26,53 @@ lastname = "nath"
 full_name = firstname + "" + lastname
 
 print(full_name)
+
+
+# Build a 30-character divider line of hyphens. 
+
+x = "-" * 30
+print(x)
+
+# Join ['red','green','blue'] with commas. 
+
+c = ['red','green','blue']
+j = ",".join(c)
+print(j)
+
+
+# Explain why join() is preferred over += in a loop. 
+
+x = " ".join(c)
+
+# Build a CSV line from a list of field strings. 
+
+c = ['red','green','blue']
+j = ",".join(c)
+print(j)
+
+
+# Use += to build 'Python' from 'Py' and 'thon'. 
+
+mess = "py"
+mess +="thon"
+print(mess)
+
+# Fix 'Score: ' + 90 using str() or an f-string. 
+
+s = 90
+print(f"Score: {s}")
+
+# Format 3.14159 to 1 decimal place with an f-string. 
+
+pi = 3.14159
+print(f"{pi:.1f}")
+
+# Format 1000000 with thousands separators. 
+
+num = 1000000
+print(f"{num:,}")
+
+# Pad the number 7 to 4 digits with leading zeros. 
+
+lead = 7
+print(f"{lead:.04d}")
