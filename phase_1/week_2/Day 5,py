@@ -1,0 +1,81 @@
+# Compute 17 // 5 and 17 % 5
+
+print(17 // 5) # Ans--> 3 it give the quotient
+
+print(17 % 5) # Ans--> 2 it give remainder
+
+#  Use += then //= to transform x=20 step by step
+
+x = 20
+
+x += 10
+print(x)
+
+x //= 5
+print(x)
+
+# Write a ternary to pick the larger of two numbers
+
+a = int(input("Enter a number: "))
+b = int(input("Enter second number: "))
+
+result = "A is greater" if a > b else "B is greater"
+
+print(result)
+
+# Write a ternary for 'even'/'odd' from n%2
+
+c = int(input("Enter a number to check if it's even or not:- "))
+
+Ans = "Even" if c % 2== 0 else "odd"
+
+print(Ans)
+
+# 105. Write a nested ternary for positive/negative/zero
+
+n = int(input("Enter a number: "))
+
+result = "Positive" if n > 0 else "Negative" if n < 0 else "Zero"
+
+print(result)
+
+
+# 106. Rewrite a ternary as a full if/else block
+
+a = int(input("Enter a number: "))
+
+if a % 2 == 0:
+    result = "Even"
+else:
+    result = "Odd"
+
+print(result)
+
+
+# 107. Explain when NOT to use a ternary
+
+"""
+Do not use a ternary when:
+1. The logic is complex.
+2. There are multiple conditions.
+3. The code becomes difficult to read.
+4. Multiple steps need to be performed.
+
+Use normal if/elif/else for complex logic.
+"""
+
+
+# 108. Compute 2**8 and explain what ** does
+
+print(2 ** 8)
+
+"""
+Ans --> 256
+
+** is the exponentiation operator.
+It means raising a number to a power.
+
+Example:
+2 ** 8 = 2 x 2 x 2 x 2 x 2 x 2 x 2x  2
+       = 256
+"""
