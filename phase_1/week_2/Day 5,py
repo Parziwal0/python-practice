@@ -76,6 +76,60 @@ Ans --> 256
 It means raising a number to a power.
 
 Example:
-2 ** 8 = 2 x 2 x 2 x 2 x 2 x 2 x 2x  2
+2 ** 8 = 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2
        = 256
 """
+
+# Evaluate 7 == 7.0 and explain the result
+
+print(7 == 7.0)
+
+"""
+
+7 == 7.0 returns True because in Python, integers and floats with the same value are considered equal.
+
+"""
+
+# Evaluate 5 != 5
+print(5 != 5)
+
+"""
+5 != 5 returns False because 5 is equal to 5, so the statement is not true.
+
+"""
+
+#Check if a number is between 1 and 100 with AND operator
+
+print("Check if a number is between 1 and 100 with AND operator:")
+n = int(input("Enter a number: "))
+if n > 1 and n < 100:
+    print("The number is between 1 and 100.")
+else:
+    print("The number is not between 1 and 100.")
+
+# Check if a number is between 1 and 100 with a chained comparison
+
+print("Check if a number is between 1 and 100 with a chained comparison:")
+n = int(input("Enter a number: "))
+if 1 < n < 100:
+    print("The number is between 1 and 100.")
+else:
+    print("The number is not between 1 and 100.")
+
+# Predict 0 and 5, then 3 and 5
+
+print(0 and 5)  # Ans--> 0
+print(3 and 5)  # Ans--> 5
+
+# Predict '' OR 'default' 
+
+print('' or 'default')  # Ans--> default
+
+# Predict 'hi' or 'x'
+
+print('hi' or 'x')  # Ans--> hi
+
+# Use or to supply a fallback for an empty username
+
+username = input("Enter your username: ") or "Guest"
+print(f"Hello, {username}!")
