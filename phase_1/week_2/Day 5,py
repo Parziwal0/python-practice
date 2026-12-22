@@ -123,13 +123,171 @@ print(3 and 5)  # Ans--> 5
 
 # Predict '' OR 'default' 
 
-print('' or 'default')  # Ans--> default
+print('' or 'default')  
 
 # Predict 'hi' or 'x'
 
-print('hi' or 'x')  # Ans--> hi
+print('hi' or 'x')  
 
 # Use or to supply a fallback for an empty username
 
 username = input("Enter your username: ") or "Guest"
 print(f"Hello, {username}!")
+
+
+
+#  Show two equal lists are not the same object with is
+
+a = [1, 2, 3]
+b = [1, 2, 3]
+
+print(a == b)  
+print(a is b)  
+
+
+# Explain why we use is None instead of == None
+
+x = None
+
+if x is None:
+    print("x is None")
+else:
+    print("x is not None")
+
+"""
+Ans --> We use 'is None' to check whether a variable
+references the None singleton object.
+
+'is' checks object identity, while '==' checks equality.
+"""
+
+
+# Check if 5 is in [1, 2, 3, 4, 5]
+numbers = [1, 2, 3, 4, 5]
+
+print(5 in numbers)  # Ans--> True (5 is present in the list)
+
+
+#  Check if 'z' is not in 'hello'
+
+s = "hello"
+
+print('z' not in s)  # Ans--> True ('z' is not present in the string)
+
+
+#  Compute 6 & 3 and explain in binary
+
+print(6 & 3) 
+
+"""
+6 in binary = 0110
+3 in binary = 0011
+
+0110
+0011
+----
+0010 = 2
+
+& is the bitwise AND operator.
+It returns 1 only when both bits are 1.
+"""
+
+
+#  Compute 6 | 3 and explain in binary
+
+print(6 | 3)  
+"""
+6 in binary = 0110
+3 in binary = 0011
+
+0110
+0011
+----
+0111 = 7
+
+| is the bitwise OR operator.
+It returns 1 when at least one bit is 1.
+"""
+
+
+#  Compute 6 ^ 3
+
+print(6 ^ 3)  
+"""
+6 in binary = 0110
+3 in binary = 0011
+
+0110
+0011
+----
+0101 = 5
+
+^ is the bitwise XOR operator.
+It returns 1 when the two bits are different.
+"""
+
+
+#  Compute 4 << 2 and relate it to multiplication
+
+print(4 << 2)  
+
+"""
+<< is the left shift operator.
+
+4 << 2 means shifting the binary digits
+of 4 two positions to the left.
+
+It is equivalent to multiplying by 2**2.
+
+4 * 2**2 = 16
+"""
+
+
+# Compute 20 >> 2 and relate it to division
+
+print(20 >> 2)  
+
+"""
+>> is the right shift operator.
+
+20 >> 2 means shifting the binary digits
+of 20 two positions to the right.
+
+For this positive integer:
+20 // 2**2 = 5
+"""
+
+
+#  Explain the difference between & (bitwise) and and (logical)
+
+print(6 & 3)  
+print(True and False)  
+
+"""
+& is a bitwise operator.
+It performs operations on individual binary bits.
+
+and is a logical operator.
+It checks whether both conditions are True.
+"""
+
+
+# Check membership of a substring 'gram' in 'Programming'
+
+s = "Programming"
+
+print('gram' in s)  
+
+# Use is to compare two variables pointing to the same object
+
+a = [10, 20, 30]
+
+b = a
+
+print(a is b)  
+
+"""
+Here, b = a does not create a new list.
+Both variables point to the same list object.
+Therefore, a is b returns True.
+"""
