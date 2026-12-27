@@ -165,15 +165,14 @@ references the None singleton object.
 # Check if 5 is in [1, 2, 3, 4, 5]
 numbers = [1, 2, 3, 4, 5]
 
-print(5 in numbers)  # Ans--> True (5 is present in the list)
+print(5 in numbers)  
 
 
 #  Check if 'z' is not in 'hello'
 
 s = "hello"
 
-print('z' not in s)  # Ans--> True ('z' is not present in the string)
-
+print('z' not in s) 
 
 #  Compute 6 & 3 and explain in binary
 
